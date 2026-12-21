@@ -1,11 +1,16 @@
-<h1 align="center">Hi 👋, I'm Júnior Quadros</h1>
+# Júnior Quadros
 
-<h3 align="center">Software Engineer</h3>
+Software engineer at [Iniciador](https://iniciador.com.br/), working on payment infrastructure built on **Open Finance Brasil**.
 
-- 🔭 I’m currently working at [Iniciador](https://iniciador.com.br/)
+Mostly backend: APIs, integrations and the internal tools that sit on top of them.
 
-- 🌱 I’m currently learning **Elixir**
+**Day to day:** TypeScript · Node · React · PostgreSQL · cloud
+**Earlier:** React Native · GraphQL / Relay
 
-- 💬 Ask me about **React, React Native, GraphQl, Typescript, Node**
+**What I care about:** typed boundaries, boring architecture, and code that's easy to delete.
 
-- 📄 Know about my  [experiences](https://www.linkedin.com/in/jrquadros)
+---
+
+[LinkedIn](https://www.linkedin.com/in/jrquadros) · [X](https://x.com/_quadros_jr)
+
+> Most of my current work lives in private repositories; what's public here is older side projects and experiments.
